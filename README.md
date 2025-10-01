@@ -159,3 +159,10 @@ The `T_EGP_PerViewData` object will lazily instantiate your struct for each new 
     and delete struct instances for views that haven't been used in a while
     (unless you mark that view as permanent).
 Unfortunately this is the only known way to ensure that dead views get cleaned up.
+
+
+# License
+
+Creative Commons 4.0 Attribution 
+
+https://creativecommons.org/licenses/by/4.0/

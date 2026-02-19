@@ -7,8 +7,8 @@ public class ExtendedGraphicsProgramming : ModuleRules
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
 		
 		PublicDependencyModuleNames.AddRange(new string[] {
-			"Core"
-		});
+			"Core", "Engine"
+        });
 		PrivateDependencyModuleNames.AddRange(new string[] {
 			"CoreUObject",
 			"Projects",
